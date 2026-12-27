@@ -1,0 +1,7 @@
+interface:
+  display_name: "QML Review"
+  short_description: "Review QML bindings, delegates and lifetimes"
+  default_prompt: "Use $qml-review to review this diff for QML correctness regressions. Report findings without editing."
+
+policy:
+  allow_implicit_invocation: false
