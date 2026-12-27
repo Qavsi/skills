@@ -1,0 +1,7 @@
+interface:
+  display_name: "QML Accessibility"
+  short_description: "Check keyboard focus and accessible control names"
+  default_prompt: "Use $qml-accessibility to check this flow for keyboard and accessibility issues. Report findings without editing."
+
+policy:
+  allow_implicit_invocation: false
