@@ -1,0 +1,7 @@
+interface:
+  display_name: "QML UI Baseline"
+  short_description: "Check Qt Quick layout and theme consistency"
+  default_prompt: "Use $qml-baseline-ui to check this screen for layout and theme issues. Report findings without editing."
+
+policy:
+  allow_implicit_invocation: false
