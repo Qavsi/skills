@@ -1,0 +1,7 @@
+interface:
+  display_name: "QML Motion Performance"
+  short_description: "Diagnose Qt Quick animation and scrolling stalls"
+  default_prompt: "Use $qml-motion-performance to diagnose stalls in this Qt Quick interaction. Report findings without editing."
+
+policy:
+  allow_implicit_invocation: false
